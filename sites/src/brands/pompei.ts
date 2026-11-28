@@ -11,8 +11,8 @@ export const pompei: Brand = {
   font: "cormorant",
   theme: {
     background: "#0e0707", surface: "#170c0c", card: "#211111", line: "#442424",
-    foreground: "#f8efe6", muted: "#c2a99c", primary: "#c9a063", secondary: "#e3c48f",
-    accent: "#f3dfbd", ink: "#0e0707", success: "#5fd38d",
+    foreground: "#f8efe6", muted: "#c2a99c", primary: "#f2c94c", secondary: "#f7dc8a",
+    accent: "#fbecc0", ink: "#0e0707", success: "#5fd38d",
   },
   scene: "grill",
   orderModes: ["Dine-in", "Takeaway", "Delivery"],

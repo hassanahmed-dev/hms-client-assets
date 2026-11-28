@@ -10,9 +10,9 @@ export const loco: Brand = {
   cupLogo: "/loco/logo.jpg",
   font: "playfair",
   theme: {
-    background: "#100806", surface: "#190d09", card: "#22130d", line: "#46281b",
-    foreground: "#fbf0e6", muted: "#c9a993", primary: "#e0673a", secondary: "#f29b6e",
-    accent: "#fbcfb2", ink: "#100806", success: "#5fd38d",
+    background: "#080b08", surface: "#0e140e", card: "#141c14", line: "#2a3a2a",
+    foreground: "#f3f6ef", muted: "#a9b8a2", primary: "#6fbf4f", secondary: "#9fd987",
+    accent: "#d3efc4", ink: "#080b08", success: "#5fd38d",
   },
   scene: "grill",
   orderModes: ["Dine-in", "Takeaway", "Delivery"],
