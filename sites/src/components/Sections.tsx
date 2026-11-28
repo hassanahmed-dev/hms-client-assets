@@ -189,7 +189,7 @@ export function Stats() {
     [Math.round(b.rating * 10), "", "Google rating", 10],
     [b.reviewsCount, "+", "Google reviews"],
     [items, "+", b.scene === "neon" ? "Ways to play & eat" : "Items on the menu"],
-    b.hours.allDay ? [24, "/7", "Open around the clock"] : b.hours.late ? [Math.floor(b.hours.open) % 12 || 12, " PM", "Opens every evening"] : [close, ampm, "Open until, every night"],
+    b.hours.unknown ? [1, " tap", "Order on WhatsApp"] : b.hours.allDay ? [24, "/7", "Open around the clock"] : b.hours.late ? [Math.floor(b.hours.open) % 12 || 12, " PM", "Opens every evening"] : [close, ampm, "Open until, every night"],
   ];
   return (
     <section className="relative py-16">
@@ -249,6 +249,7 @@ export function Gallery() {
 
 export function Reviews() {
   const { b } = useSite();
+  if (!b.reviews.length) return null;
   const card = (r: (typeof b.reviews)[number]) => (
     <figure key={r.name} className="card mx-3 w-[22rem] shrink-0 p-6">
       <Quote className="h-7 w-7 text-primary" />
@@ -360,7 +361,7 @@ export function Visit() {
               <ul className="mt-5 space-y-2 text-sm">
                 {days.map((d, i) => (
                   <li key={d} className={cn("flex justify-between rounded-xl px-3 py-2", st?.day === i ? "bg-primary/15 font-bold text-foreground" : "text-muted")}>
-                    <span>{d}</span><span>{b.hours.allDay ? "Open 24 hours" : <>{fmt(b.hours.open)} – {b.hours.late ? "late" : fmt(b.hours.close)}</>}</span>
+                    <span>{d}</span><span>{b.hours.unknown ? "Ask on WhatsApp" : b.hours.allDay ? "Open 24 hours" : <>{fmt(b.hours.open)} – {b.hours.late ? "late" : fmt(b.hours.close)}</>}</span>
                   </li>
                 ))}
               </ul>

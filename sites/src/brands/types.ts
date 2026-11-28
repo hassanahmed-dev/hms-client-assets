@@ -2,7 +2,7 @@ export type Art =
   | "hot" | "iced" | "frappe" | "tea" | "mocktail" | "shake" | "burger" | "sandwich" | "fries"
   | "curry" | "bbq" | "pasta" | "bread" | "salad" | "soup" | "seafood" | "chicken" | "sheesha" | "game";
 
-export type Slug = "vox" | "barasti" | "miami" | "marina" | "ember" | "delights" | "lafuma" | "amour" | "cafe1947" | "sugarfix" | "glitch" | "steamy" | "lalounge" | "dejavu" | "chailounge" | "cupshup" | "roofyard" | "hawaii" | "terrace" | "mamu" | "mykarachi" | "majestic" | "kebabmore" | "mamachai" | "raya" | "central" | "bhaijaan" | "dawatinn" | "bhaiya" | "hotpot" | "karamkhan" | "coconutgrove" | "pompei" | "testkitchen" | "loco" | "thestory";
+export type Slug = "vox" | "barasti" | "miami" | "marina" | "ember" | "delights" | "lafuma" | "amour" | "cafe1947" | "sugarfix" | "glitch" | "steamy" | "lalounge" | "dejavu" | "chailounge" | "cupshup" | "roofyard" | "hawaii" | "terrace" | "mamu" | "mykarachi" | "majestic" | "kebabmore" | "mamachai" | "raya" | "central" | "bhaijaan" | "dawatinn" | "bhaiya" | "hotpot" | "karamkhan" | "coconutgrove" | "pompei" | "testkitchen" | "loco" | "thestory" | "rosati" | "chaupal" | "prime109" | "saltage" | "chopprime" | "baanthai" | "cryingtiger" | "duaclifton" | "enigma" | "maison";
 
 export type Item = { n: string; p: number; d: string; t: Art; c: string; tag?: string };
 export type Category = { name: string; items: Item[] };
@@ -28,7 +28,7 @@ export type Brand = {
   areaLine: string;
   mapQuery: string;
   /** late: closing time is not published, shown as "late" */
-  hours: { open: number; close: number; text: string; late?: boolean; allDay?: boolean };
+  hours: { open: number; close: number; text: string; late?: boolean; allDay?: boolean; unknown?: boolean };
   rating: number;
   reviewsCount: number;
   priceRange: string;

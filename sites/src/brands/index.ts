@@ -34,9 +34,19 @@ import { pompei } from "./pompei";
 import { testkitchen } from "./testkitchen";
 import { loco } from "./loco";
 import { thestory } from "./thestory";
+import { rosati } from "./rosati";
+import { chaupal } from "./chaupal";
+import { prime109 } from "./prime109";
+import { saltage } from "./saltage";
+import { chopprime } from "./chopprime";
+import { baanthai } from "./baanthai";
+import { cryingtiger } from "./cryingtiger";
+import { duaclifton } from "./duaclifton";
+import { enigma } from "./enigma";
+import { maison } from "./maison";
 import type { Brand } from "./types";
 
-export const brands = { vox, barasti, miami, marina, ember, delights, lafuma, amour, cafe1947, sugarfix, glitch, steamy, lalounge, dejavu, chailounge, cupshup, roofyard, hawaii, terrace, mamu, mykarachi, majestic, kebabmore, mamachai, raya, central, bhaijaan, dawatinn, bhaiya, hotpot, karamkhan, coconutgrove, pompei, testkitchen, loco, thestory };
+export const brands = { vox, barasti, miami, marina, ember, delights, lafuma, amour, cafe1947, sugarfix, glitch, steamy, lalounge, dejavu, chailounge, cupshup, roofyard, hawaii, terrace, mamu, mykarachi, majestic, kebabmore, mamachai, raya, central, bhaijaan, dawatinn, bhaiya, hotpot, karamkhan, coconutgrove, pompei, testkitchen, loco, thestory, rosati, chaupal, prime109, saltage, chopprime, baanthai, cryingtiger, duaclifton, enigma, maison };
 
 /** Pick the brand from the host name (hms-demo-barasti..., barasti.com, ...) or ?brand= in dev. */
 export function brandFromHost(host: string | null | undefined): Brand {
@@ -77,6 +87,16 @@ export function brandFromHost(host: string | null | undefined): Brand {
   if (h.includes("testkitchen")) return testkitchen;
   if (h.includes("loco")) return loco;
   if (h.includes("thestory")) return thestory;
+  if (h.includes("rosati")) return rosati;
+  if (h.includes("chaupal")) return chaupal;
+  if (h.includes("prime109")) return prime109;
+  if (h.includes("saltage")) return saltage;
+  if (h.includes("chopprime")) return chopprime;
+  if (h.includes("baanthai")) return baanthai;
+  if (h.includes("cryingtiger")) return cryingtiger;
+  if (h.includes("duaclifton")) return duaclifton;
+  if (h.includes("enigma")) return enigma;
+  if (h.includes("maison")) return maison;
   const env = process.env.NEXT_PUBLIC_BRAND as keyof typeof brands | undefined;
   return (env && brands[env]) || vox;
 }

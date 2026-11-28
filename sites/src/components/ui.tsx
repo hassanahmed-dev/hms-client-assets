@@ -81,6 +81,7 @@ export function useOpen() {
   const [s, setS] = useState<{ open: boolean; day: number } | null>(null);
   useEffect(() => {
     const calc = () => {
+      if (b.hours.unknown) { setS(null); return; }
       const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Karachi", hour: "numeric", hour12: false, weekday: "short" }).formatToParts(new Date());
       const h = Number(parts.find((p) => p.type === "hour")?.value || 0) % 24;
       const wd = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].indexOf(parts.find((p) => p.type === "weekday")?.value || "Mon");
