@@ -13,9 +13,9 @@ export const duaclifton: Brand = {
     "line": "#3c3022",
     "foreground": "#f9f1e4",
     "muted": "#c3ae92",
-    "primary": "#e0a234",
-    "secondary": "#f2c56f",
-    "accent": "#fbe3b0",
+    "primary": "#e23b2e",
+    "secondary": "#f2715f",
+    "accent": "#fcd3cc",
     "ink": "#0a0907",
     "success": "#5fd38d"
   },
