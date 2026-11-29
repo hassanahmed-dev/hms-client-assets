@@ -36,7 +36,7 @@ export const chaupal: Brand = {
     "end": "Barbecue, prawns, desi classics and dessert.",
     "sub": "Chaupal's desi exotic buffet on Seaview, with barbecue, prawns, chicken and desi favourites, a sea breeze and space for families and big groups. Message us for today's buffet timings and price."
   },
-  "wa": "923041110024",
+  "wa": "923052227292",
   "phone": "0304 1110024",
   "address": "Abdul Sattar Edhi Avenue (Seaview), DHA Phase 6, Karachi",
   "areaLine": "Seaview, DHA Phase 6",

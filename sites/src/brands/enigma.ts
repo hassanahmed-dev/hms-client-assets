@@ -324,7 +324,7 @@ export const enigma: Brand = {
     ],
     [
       "Can I book a table or a birthday?",
-      "Yes. Call or WhatsApp 0300 1364462 for reservations."
+      "Yes. Call 0300 1364462 for reservations."
     ],
     [
       "Why does the menu say Ask price?",
