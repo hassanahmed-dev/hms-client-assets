@@ -13,9 +13,9 @@ export const coterotie: Brand = {
     "line": "#46302f",
     "foreground": "#faf3ee",
     "muted": "#cdb9b2",
-    "primary": "#b5485a",
-    "secondary": "#d98a8f",
-    "accent": "#f3d7d3",
+    "primary": "#e3343a",
+    "secondary": "#f0777a",
+    "accent": "#fbd2d3",
     "ink": "#120b0c",
     "success": "#5fd38d"
   },

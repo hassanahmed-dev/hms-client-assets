@@ -13,9 +13,9 @@ export const banchan: Brand = {
     "line": "#3b3030",
     "foreground": "#f7f2f0",
     "muted": "#c0b3af",
-    "primary": "#d63c3c",
-    "secondary": "#ee7a6e",
-    "accent": "#f9d0ca",
+    "primary": "#ec4fd8",
+    "secondary": "#f48ee6",
+    "accent": "#fbd6f5",
     "ink": "#0b0909",
     "success": "#5fd38d"
   },
