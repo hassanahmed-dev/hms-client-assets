@@ -44,9 +44,20 @@ import { cryingtiger } from "./cryingtiger";
 import { duaclifton } from "./duaclifton";
 import { enigma } from "./enigma";
 import { maison } from "./maison";
+import { coterotie } from "./coterotie";
+import { yazu } from "./yazu";
+import { nori } from "./nori";
+import { noto } from "./noto";
+import { satori } from "./satori";
+import { danoi } from "./danoi";
+import { casavilla } from "./casavilla";
+import { charcoalgrill } from "./charcoalgrill";
+import { marigold } from "./marigold";
+import { olivetree } from "./olivetree";
+import { banchan } from "./banchan";
 import type { Brand } from "./types";
 
-export const brands = { vox, barasti, miami, marina, ember, delights, lafuma, amour, cafe1947, sugarfix, glitch, steamy, lalounge, dejavu, chailounge, cupshup, roofyard, hawaii, terrace, mamu, mykarachi, majestic, kebabmore, mamachai, raya, central, bhaijaan, dawatinn, bhaiya, hotpot, karamkhan, coconutgrove, pompei, testkitchen, loco, thestory, rosati, chaupal, prime109, saltage, chopprime, baanthai, cryingtiger, duaclifton, enigma, maison };
+export const brands = { vox, barasti, miami, marina, ember, delights, lafuma, amour, cafe1947, sugarfix, glitch, steamy, lalounge, dejavu, chailounge, cupshup, roofyard, hawaii, terrace, mamu, mykarachi, majestic, kebabmore, mamachai, raya, central, bhaijaan, dawatinn, bhaiya, hotpot, karamkhan, coconutgrove, pompei, testkitchen, loco, thestory, rosati, chaupal, prime109, saltage, chopprime, baanthai, cryingtiger, duaclifton, enigma, maison, coterotie, yazu, nori, noto, satori, danoi, casavilla, charcoalgrill, marigold, olivetree, banchan };
 
 /** Pick the brand from the host name (hms-demo-barasti..., barasti.com, ...) or ?brand= in dev. */
 export function brandFromHost(host: string | null | undefined): Brand {
@@ -97,6 +108,17 @@ export function brandFromHost(host: string | null | undefined): Brand {
   if (h.includes("duaclifton")) return duaclifton;
   if (h.includes("enigma")) return enigma;
   if (h.includes("maison")) return maison;
+  if (h.includes("coterotie")) return coterotie;
+  if (h.includes("yazu")) return yazu;
+  if (h.includes("nori")) return nori;
+  if (h.includes("noto")) return noto;
+  if (h.includes("satori")) return satori;
+  if (h.includes("danoi")) return danoi;
+  if (h.includes("casavilla")) return casavilla;
+  if (h.includes("charcoalgrill")) return charcoalgrill;
+  if (h.includes("marigold")) return marigold;
+  if (h.includes("olivetree")) return olivetree;
+  if (h.includes("banchan")) return banchan;
   const env = process.env.NEXT_PUBLIC_BRAND as keyof typeof brands | undefined;
   return (env && brands[env]) || vox;
 }

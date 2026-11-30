@@ -87,7 +87,9 @@ export function useOpen() {
       const wd = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].indexOf(parts.find((p) => p.type === "weekday")?.value || "Mon");
       const { open, close } = b.hours;
       const isOpen = b.hours.allDay ? true : b.hours.late ? h >= Math.ceil(open) : close > open ? h >= open && h < close : h >= open || h < close;
-      setS({ open: isOpen, day: wd });
+      const onBreak = b.hours.breakFrom !== undefined && b.hours.breakTo !== undefined && h >= b.hours.breakFrom && h < b.hours.breakTo;
+      const dayOff = b.hours.closedDay === wd;
+      setS({ open: isOpen && !onBreak && !dayOff, day: wd });
     };
     calc();
     const t = setInterval(calc, 60000);
