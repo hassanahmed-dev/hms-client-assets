@@ -36,7 +36,7 @@ export const nori: Brand = {
     "end": "An authentic Japanese experience.",
     "sub": "House rolls, nigiri platters, dynamite prawn, gyu curry ramen, salmon teppanyaki and wasabi beef. Evenings on weekdays, from 12:30 PM on weekends."
   },
-  "wa": "923102888179",
+  "wa": "923471266050",
   "phone": "0310 2888179",
   "address": "Building 23-C, Lane 10, Zulfiqar Commercial, DHA Phase 8, Karachi",
   "areaLine": "DHA Phase 8",

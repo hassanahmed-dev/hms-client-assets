@@ -36,7 +36,7 @@ export const casavilla: Brand = {
     "end": "Steaks and grills in Clifton.",
     "sub": "Steak Deluxe on a lava stone, chimichurri filet mignon, Chicken Deluxe with three sauces, dynamite prawns and the Chocoluxe Fusion Dome. Private, non-smoking seating for celebrations."
   },
-  "wa": "923005972313",
+  "wa": "923290825441",
   "phone": "0300 5972313",
   "address": "Plot D-74, 26th Street, Block 4, Clifton, Karachi",
   "areaLine": "Block 4 Clifton",
